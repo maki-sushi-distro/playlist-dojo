@@ -1,0 +1,15 @@
+.song-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 3px;
+  padding: 1px;
+}
+.cover-photo {
+  width: 100px;
+  height: 150px;
+}
+.song-container {
+  height: 250px;
+  width: 200px;
+}
