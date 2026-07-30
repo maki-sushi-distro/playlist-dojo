@@ -1,50 +1,74 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html,
-body,
-#root {
+.header-wrapper {
   width: 100%;
+  padding: 15px 20px 20px 20px;
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.2) 0%, rgba(15, 23, 42, 0.4) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .title-wrapper {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2px;
-  padding: 5px;
+  gap: 6px;
+  text-align: center;
 }
-.image-logo {
-  width: 50px;
-  height: 50px;
-}
+
 .logo-container {
   display: flex;
   justify-content: center;
   align-items: center;
-  align-content: center;
-  gap: 5px;
-  padding: 0;
-  margin: 2px;
+  gap: 12px;
+  margin-bottom: 2px;
 }
+
+.image-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 15px rgba(56, 189, 248, 0.5));
+  transition: transform 0.3s ease;
+}
+
+.image-logo:hover {
+  transform: scale(1.08) rotate(3deg);
+}
+
 .logo-text {
-  color: #0088ff;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #c084fc 0%, #a78bfa 50%, #f472b6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 4px 20px rgba(56, 189, 248, 0.3);
 }
+
 .caption {
-  font-size: 14px;
-  padding: 0;
-  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #94a3b8;
+  letter-spacing: 0.2px;
 }
-.header-wrapper {
-  border-bottom: 1px solid black;
-  width: 100%;
-}
+
 .footer-wrapper {
+  width: 100%;
+  margin-top: auto;
   display: flex;
   justify-content: center;
   align-items: center;
   font-size: 12px;
+  font-weight: 500;
+  background: rgba(7, 11, 25, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 20px;
+  color: #64748b;
+  letter-spacing: 0.3px;
 }
